@@ -1,0 +1,140 @@
+.material-detail-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.back-btn {
+  margin-bottom: var(--spacing-lg);
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}
+
+.detail-card {
+  padding: 2.5rem;
+}
+
+.detail-header {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 2rem;
+}
+
+.detail-icon {
+  width: 80px;
+  height: 80px;
+  background-color: var(--primary-color);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 8px 16px rgba(30, 64, 175, 0.2);
+}
+
+.detail-title-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.detail-title-section h1 {
+  font-size: 1.8rem;
+  margin: 0.25rem 0;
+}
+
+.detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.detail-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.detail-body {
+  margin-bottom: 2.5rem;
+}
+
+.detail-body h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.description {
+  color: var(--text-main);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.file-info-box {
+  background-color: rgba(0, 0, 0, 0.03);
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  gap: 3rem;
+}
+
+[data-theme='dark'] .file-info-box {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.info-item .label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.info-item .value {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.btn-lg {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+}
+
+.btn-report {
+  color: var(--danger-color);
+  border-color: var(--danger-color);
+}
+
+.btn-report:hover {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .detail-header {
+    flex-direction: column;
+  }
+  
+  .detail-actions {
+    flex-direction: column;
+  }
+  
+  .detail-actions button {
+    width: 100%;
+  }
+}
